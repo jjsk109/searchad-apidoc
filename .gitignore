@@ -439,3 +439,6 @@ paket-files/
 # JetBrains Rider
 .idea/
 *.sln.iml
+node-sample/javascript/.env
+node-sample/typescript/.env
+node-sample/typescript/package-lock.json
